@@ -151,6 +151,16 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://www.byteshield.com/zh/blog/waf-false-positives-access-control/</loc>
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.byteshield.com/zh/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.byteshield.com/en/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://www.byteshield.com/ja/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.byteshield.com/zh/blog/waf-false-positives-access-control/" />
+<lastmod>2026-11-24T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://www.byteshield.com/zh/blog/origin-resilience-cdn-overload/</loc>
 <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.byteshield.com/zh/blog/origin-resilience-cdn-overload/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://www.byteshield.com/en/blog/origin-resilience-cdn-overload/" />
@@ -501,6 +511,16 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://www.byteshield.com/en/blog/waf-false-positives-access-control/</loc>
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.byteshield.com/zh/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.byteshield.com/en/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://www.byteshield.com/ja/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.byteshield.com/zh/blog/waf-false-positives-access-control/" />
+<lastmod>2026-11-24T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://www.byteshield.com/en/blog/origin-resilience-cdn-overload/</loc>
 <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.byteshield.com/zh/blog/origin-resilience-cdn-overload/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://www.byteshield.com/en/blog/origin-resilience-cdn-overload/" />
@@ -849,6 +869,16 @@
 <lastmod>2026-08-12T02:05:19.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.byteshield.com/ja/blog/waf-false-positives-access-control/</loc>
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.byteshield.com/zh/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://www.byteshield.com/en/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://www.byteshield.com/ja/blog/waf-false-positives-access-control/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.byteshield.com/zh/blog/waf-false-positives-access-control/" />
+<lastmod>2026-11-24T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
 <loc>https://www.byteshield.com/ja/blog/origin-resilience-cdn-overload/</loc>

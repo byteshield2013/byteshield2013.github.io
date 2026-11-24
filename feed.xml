@@ -5,8 +5,15 @@
     <link>https://www.byteshield.com/en/blog/</link>
     <description>Articles on CDN acceleration, DDoS/WAF security, and China cross-border delivery from the ByteShield team.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 14 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.byteshield.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What to Do About WAF False Positives: From Request Troubleshooting to Precise Access Control, Balancing Website Protection and Normal Access</title>
+      <link>https://www.byteshield.com/en/blog/waf-false-positives-access-control/</link>
+      <guid>https://www.byteshield.com/en/blog/waf-false-positives-access-control/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Forms won&apos;t submit, logins break, or API requests fail after you enable a WAF? Learn how to find the layer that blocked the request, reproduce it, tune precise access control and CC and Bot policies, and verify the result without weakening protection.</description>
+    </item>
     <item>
       <title>Your Site Is Behind a CDN, So Why Is the Origin Still Overloaded? Building Origin Resilience, From Caching and Dynamic Requests to Failover</title>
       <link>https://www.byteshield.com/en/blog/origin-resilience-cdn-overload/</link>
