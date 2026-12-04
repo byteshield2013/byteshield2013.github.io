@@ -5,8 +5,15 @@
     <link>https://www.byteshield.com/en/blog/</link>
     <description>Articles on CDN acceleration, DDoS/WAF security, and China cross-border delivery from the ByteShield team.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.byteshield.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Improve AI Application Performance: From Data Movement and Network Latency to CDN Architecture</title>
+      <link>https://www.byteshield.com/en/blog/ai-application-performance-cdn/</link>
+      <guid>https://www.byteshield.com/en/blog/ai-application-performance-cdn/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A slow AI response is not always the model&apos;s fault. See how one AI request crosses authentication, vector search, cross-region transfer, and inference, how latency adds up, and which parts of an AI application a CDN can improve.</description>
+    </item>
     <item>
       <title>What to Do About WAF False Positives: From Request Troubleshooting to Precise Access Control, Balancing Website Protection and Normal Access</title>
       <link>https://www.byteshield.com/en/blog/waf-false-positives-access-control/</link>
